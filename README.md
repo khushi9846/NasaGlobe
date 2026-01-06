@@ -167,8 +167,8 @@ cd ComposeWorldWind
 
 📸 Screenshots / Demo
 
-<img width="1198" height="2531" alt="image" src="https://github.com/user-attachments/assets/fd3d4b45-0a99-41fc-903d-c71868b3d02c" />
-<img width="1198" height="2531" alt="image" src="https://github.com/user-attachments/assets/aeb73255-dc55-48bc-bb99-96c82740e522" />
+<img width="118" height="251" alt="image" src="https://github.com/user-attachments/assets/fd3d4b45-0a99-41fc-903d-c71868b3d02c" />
+<img width="118" height="251" alt="image" src="https://github.com/user-attachments/assets/aeb73255-dc55-48bc-bb99-96c82740e522" />
 
 
 📜 License
@@ -189,3 +189,4 @@ Android Jetpack / Compose Team
 This project is not production-ready and should not be treated as a maintained library.
 
 If you use any part of this codebase in a real application, you do so at your own risk.
+
